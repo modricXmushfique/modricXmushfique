@@ -2,7 +2,7 @@
 
 # Hi, I'm Mushfique Sarwar <img src="https://emojis.slackmojis.com/emojis/images/1643515716/14568/wave.gif" width="28">
 
-### Software Engineer Intern @ Valtrena Technologies · Founder @ ORYNVO
+### Software Engineer @ Valtrena Technologies · Founder @ ORYNVO
 
 **CS @ BRAC University · Dhaka, Bangladesh 🇧🇩**
 
@@ -18,7 +18,7 @@
 
 I'm a **Computer Science undergraduate at BRAC University** and a software engineer who builds web apps, back-end APIs and practical AI tools.
 
-- 💼 **Software Engineer Intern @ Valtrena Technologies Ltd** (remote, UK-registered): I build websites, web apps and internal business tools, plus **AI chatbots and workflow automations** for international clients, from requirements to deployment.
+- 💼 **Software Engineer @ Valtrena Technologies Ltd** (remote, UK-registered): full-time since December 2026, after interning there from September to November 2026. I build websites, web apps and internal business tools, plus **AI chatbots and workflow automations** for international clients, from requirements to deployment.
 - 🤖 **Founder @ ORYNVO**: an early-stage AI research and engineering company focused on **reliable, safe and useful AI**, rooted in Bangladesh. We do AI engineering, evaluation and consulting, including fine-tuning small open-weight models, and we're designing **Bangla-first** software for local businesses (restaurant ordering, clinic, pharmacy and hiring tools).
 - 🏠 **Founder @ BDFY Properties**: a property buying and selling business in Dhaka and Chattogram.
 
@@ -173,7 +173,7 @@ Relevant coursework: Database Systems, Computer Networks, Data Structures and Al
 
 🗣️ Bangla (native) · English (professional working proficiency)
 
-*Open to software engineering internships and collaborations on AI and Bangla-first products.*
+*Open to collaborations on AI and Bangla-first products.*
 
 </div>
 
